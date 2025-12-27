@@ -1,0 +1,48 @@
+body {
+  background-color: rgb(0, 0, 24);
+}
+
+.headline {
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  text-align: center;
+}
+
+.information-p {
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  text-align: center;
+}
+
+.main {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Child of main */
+.wrapper {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+}
+
+.go-btn {
+  /* postion */
+  margin-top: auto;
+  align-self: center;
+  margin-bottom: 24px;
+
+  /* style */
+  color: white;
+  background-color: rgb(0, 140, 255);
+  border: none;
+  border-radius: 25px;
+  font-size: 20px;
+  padding: 0 10% 0 10%;
+  margin-bottom: 10%px;
+}
